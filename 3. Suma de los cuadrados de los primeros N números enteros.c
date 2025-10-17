@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int N, i, suma = 0;
+
+    printf("Ingrese un numero entero N: ");
+    scanf("%d", &N);
+
+    for (i = 1; i <= N; i++) {
+        suma += i * i;
+    }
+
+    printf("La suma de los cuadrados de los primeros %d numeros es: %d\n", N, suma);
+
+    return 0;
+}
